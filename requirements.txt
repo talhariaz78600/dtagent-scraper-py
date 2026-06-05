@@ -1,0 +1,7 @@
+aiohttp>=3.9,<4
+apscheduler>=3.10,<4
+beautifulsoup4>=4.12,<5
+Django>=5.2,<6
+gunicorn>=22,<27
+pymongo>=4.7,<5
+python-dotenv>=1.0,<2
