@@ -27,6 +27,7 @@ def run_scraper(source_id, collector: ErrorCollector):
 
 
 def _build_document(source_id, article_data, now):
+    
     return {
         "source": source_id,
         "title": article_data.get("title"),

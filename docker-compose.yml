@@ -5,6 +5,8 @@ services:
       - "8000:8000"
     env_file:
       - .env
+    environment:
+      ALLOWED_HOSTS: "localhost,127.0.0.1,0.0.0.0,web"
     volumes:
       - ./.env:/app/.env:ro
     restart: unless-stopped
